@@ -1,0 +1,123 @@
+{
+  "brand": "Independent Game Studio",
+  "home": "Home",
+  "nav": {
+    "games": "Games",
+    "about": "About",
+    "press": "Press",
+    "contact": "Contact"
+  },
+  "lang": "Language",
+  "menu": "Menu",
+  "footer": "Footer",
+  "skip": "Skip to content",
+  "main": "Main navigation",
+  "states": {
+    "development": "In Development",
+    "soon": "Coming Soon",
+    "released": "Available on Steam"
+  },
+  "wishlist": "Wishlist on Steam",
+  "view": "View on Steam",
+  "back": "All games",
+  "details": "Game details",
+  "genre": "Genre",
+  "platform": "Platform",
+  "mode": "Players",
+  "single": "Single-player",
+  "languages": "Interface languages",
+  "langNames": {
+    "en": "English",
+    "zh-TW": "Traditional Chinese",
+    "zh-CN": "Simplified Chinese",
+    "ja": "Japanese"
+  },
+  "features": "How to play",
+  "shots": "Screenshots",
+  "trailer": "Gameplay trailer",
+  "zhVideo": "Footage in Traditional Chinese",
+  "prev": "Previous screenshot",
+  "next": "Next screenshot",
+  "close": "Close",
+  "zoom": "Enlarge screenshot",
+  "aboutTitle": "About FOLKUAI",
+  "about": [
+    "We make independent games about running a business and building a collection.",
+    "In one of our games you might have to decide whether to sell a rare find or put it to use. In another, you may want to keep it just because you like it. Those small decisions are where we start designing a game.",
+    "We build each world around its own mix of strategy, exploration and collecting, with an art style that suits the people and places you meet along the way."
+  ],
+  "pressTitle": "Press kits",
+  "pressIntro": "Official FOLKUAI logos for articles, videos and streams. Please contact us for game artwork and interviews.",
+  "brandKit": "Studio logos",
+  "brandInfo": "The FOLKUAI symbol, wordmark and two logo layouts.",
+  "kitInfo": "Logo, cover art, screenshots and a game overview.",
+  "download": "Download",
+  "pressContact": "For interviews and other media requests",
+  "contactTitle": "Contact us",
+  "contactText": "Get in touch about a game, report a bug, share feedback or ask about press coverage and partnerships.",
+  "support": "Reporting a bug?",
+  "supportInfo": "Include the game title, version and what happened just before the issue. A screenshot helps us see what went wrong.",
+  "media": "Press and creators",
+  "mediaInfo": "Download the studio logos or email us for game artwork and interviews.",
+  "copy": "Copy email",
+  "copied": "Email copied",
+  "copyFailed": "Select the address and copy it manually.",
+  "email": "Email",
+  "steamBrand": "FOLKUAI on Steam",
+  "notFound": "Page not found",
+  "missing": "The page you’re looking for may have moved.",
+  "goHome": "Back to home",
+  "desc": {
+    "home": "FOLKUAI is an independent game studio making management and collecting games. Discover Heroes & Copper and The Shop Still Open.",
+    "games": "Explore Heroes & Copper and The Shop Still Open, two management games in development at FOLKUAI.",
+    "about": "Learn about FOLKUAI, an independent studio making games about management, collecting, strategy and exploration.",
+    "press": "Official FOLKUAI logos and press resources for journalists, streamers and content creators.",
+    "contact": "Contact FOLKUAI for player support, bug reports, feedback, press inquiries and business partnerships."
+  },
+  "games": {
+    "heroes-and-copper": {
+      "name": "Heroes & Copper",
+      "genre": "Fantasy guild management sim",
+      "short": "Bring a merchant house back to life. Run the shop, send adventurers out on guild jobs and decide what to make from the materials they bring home.",
+      "intro": "What should a merchant do with a beast hide? You could sell it today or ask the workshop to turn it into a coin purse. The profit could buy your adventurers better armor for their next trip.",
+      "features": [
+        [
+          "Run the shop",
+          "Choose what goes on the shelves, set prices and watch what sells. Trade between towns to find new customers for your goods."
+        ],
+        [
+          "Pick a party",
+          "Choose a captain and send a party of adventurers to take on a commission from the guild board."
+        ],
+        [
+          "Put the workshop to work",
+          "Sort through the materials your party brings back. Some will make useful equipment. Others might be worth more on the shop floor."
+        ]
+      ],
+      "shots": [],
+      "art": ""
+    },
+    "the-shop-still-open": {
+      "name": "The Shop Still Open",
+      "genre": "Corner shop and collecting sim",
+      "short": "Keep a corner shop in Taiwan. Stock the shelves before school lets out and hunt for the vintage toys missing from your collection.",
+      "intro": "A customer wants to buy the very figure that completes your collection. Do you sell it or set it aside? In this little shop, a good day for business can be a tough one for a collector.",
+      "features": [
+        [
+          "Before the school bell",
+          "Check what sold out yesterday and choose which sweets, toys and drinks to order for the after-school rush."
+        ],
+        [
+          "Study the packaging",
+          "Compare a toy with the pictures in a collector’s guide. A tiny mark on the back of a card can give a knockoff away."
+        ],
+        [
+          "Hold a marble to the light",
+          "Turn a marble from a soda bottle until a picture comes into view. Choose your cut and save the result in your album."
+        ]
+      ],
+      "shots": [],
+      "art": ""
+    }
+  }
+}

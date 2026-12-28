@@ -1,0 +1,33 @@
+[
+  {
+    "id": "heroes-and-copper",
+    "status": "development",
+    "steam": null,
+    "platform": "Windows",
+    "languages": [
+      "en",
+      "zh-TW",
+      "zh-CN",
+      "ja"
+    ],
+    "art": false,
+    "screens": 0,
+    "video": null,
+    "press": false
+  },
+  {
+    "id": "the-shop-still-open",
+    "status": "development",
+    "steam": null,
+    "platform": "Windows",
+    "languages": [
+      "en",
+      "zh-TW",
+      "ja"
+    ],
+    "art": false,
+    "screens": 0,
+    "video": null,
+    "press": false
+  }
+]
