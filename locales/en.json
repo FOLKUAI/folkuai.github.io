@@ -42,12 +42,12 @@
   "zoom": "Enlarge screenshot",
   "aboutTitle": "About FOLKUAI",
   "about": [
-    "We make independent games about running a business and building a collection.",
-    "In one of our games you might have to decide whether to sell a rare find or put it to use. In another, you may want to keep it just because you like it. Those small decisions are where we start designing a game.",
-    "We build each world around its own mix of strategy, exploration and collecting, with an art style that suits the people and places you meet along the way."
+    "We make management games about the things people choose to keep, sell and pass on.",
+    "A merchant looks at a piece of leather and sees tomorrow’s stock. A shopkeeper looks at a toy and remembers the one missing from a set. We like building systems where the same object means different things to different players.",
+    "Our games mix strategy, collecting and exploration. We give each world its own look, from a caravan crossing the mountains to a pencil-drawn corner shop in Taiwan."
   ],
   "pressTitle": "Press kits",
-  "pressIntro": "Official FOLKUAI logos for articles, videos and streams. Please contact us for game artwork and interviews.",
+  "pressIntro": "Download artwork and game information for articles, videos and streams.",
   "brandKit": "Studio logos",
   "brandInfo": "The FOLKUAI symbol, wordmark and two logo layouts.",
   "kitInfo": "Logo, cover art, screenshots and a game overview.",
@@ -58,7 +58,7 @@
   "support": "Reporting a bug?",
   "supportInfo": "Include the game title, version and what happened just before the issue. A screenshot helps us see what went wrong.",
   "media": "Press and creators",
-  "mediaInfo": "Download the studio logos or email us for game artwork and interviews.",
+  "mediaInfo": "Find logos, artwork and game information in our press kits.",
   "copy": "Copy email",
   "copied": "Email copied",
   "copyFailed": "Select the address and copy it manually.",
@@ -78,46 +78,56 @@
     "heroes-and-copper": {
       "name": "Heroes & Copper",
       "genre": "Fantasy guild management sim",
-      "short": "Bring a merchant house back to life. Run the shop, send adventurers out on guild jobs and decide what to make from the materials they bring home.",
-      "intro": "What should a merchant do with a beast hide? You could sell it today or ask the workshop to turn it into a coin purse. The profit could buy your adventurers better armor for their next trip.",
+      "short": "Rebuild your family’s merchant house. Send adventurers into ruins and turn their finds into goods for your shelves.",
+      "intro": "Your party is back with a single beast hide. Sell it now, or add a little linen and have the workshop make a leather coin purse? A good day at the shop could pay for the armor that gets your adventurers a little farther next time.",
       "features": [
         [
-          "Run the shop",
-          "Choose what goes on the shelves, set prices and watch what sells. Trade between towns to find new customers for your goods."
+          "Trade across eleven towns",
+          "Try putting malt candy next to the roasted grain tea. Check what sells, set the shelves to restock automatically and look for goods in short supply at the harbor."
         ],
         [
-          "Pick a party",
-          "Choose a captain and send a party of adventurers to take on a commission from the guild board."
+          "Choose your captain",
+          "Pick a hunt from the guild board or give your captain guidelines for choosing jobs. Battles play out automatically, and a captain’s temperament can tip the balance between pressing on and heading home."
         ],
         [
-          "Put the workshop to work",
-          "Sort through the materials your party brings back. Some will make useful equipment. Others might be worth more on the shop floor."
+          "Leave a path for the next party",
+          "Explore fifteen labyrinths, ruins and dungeons for rare crafting materials. When veterans retire, new recruits can take up their gear and follow the shortcuts they found."
         ]
       ],
-      "shots": [],
-      "art": ""
+      "shots": [
+        "The shop’s pricing panel with roasted grain tea selected beside malt candy.",
+        "A flag marks an adventuring party on a map of eleven towns linked by land and sea.",
+        "Six hunts on the guild board, each with a reward and possible loot.",
+        "The Goods Guide lists beast hide and linen for a leather coin purse."
+      ],
+      "art": "Four adventurers escort a loaded wagon toward a hilltop town beneath snowcapped mountains."
     },
     "the-shop-still-open": {
       "name": "The Shop Still Open",
       "genre": "Corner shop and collecting sim",
-      "short": "Keep a corner shop in Taiwan. Stock the shelves before school lets out and hunt for the vintage toys missing from your collection.",
-      "intro": "A customer wants to buy the very figure that completes your collection. Do you sell it or set it aside? In this little shop, a good day for business can be a tough one for a collector.",
+      "short": "Run a corner shop in Taiwan, hunt for vintage toys and discover the tiny pictures hidden inside soda-bottle marbles.",
+      "intro": "School’s out. A pair of fox ears pokes up at the back of the line. It’s Qin, one of the regulars at your little shop. You’ve just completed a set of figures, and someone’s made a good offer on the last one you found. Can you part with it?",
       "features": [
         [
-          "Before the school bell",
-          "Check what sold out yesterday and choose which sweets, toys and drinks to order for the after-school rush."
+          "Eight spots on the shelf",
+          "Check yesterday’s receipts before you stock up. What sold out? What did the neighbors find too expensive? Set your prices and flip the sign to Open."
         ],
         [
-          "Study the packaging",
-          "Compare a toy with the pictures in a collector’s guide. A tiny mark on the back of a card can give a knockoff away."
+          "Spot the knockoff",
+          "Compare a toy with its picture in the maker’s guide. Check the mark on the back and shine a light across the wrapper. Only originals count toward a set, but you can keep the knockoffs too."
         ],
         [
-          "Hold a marble to the light",
-          "Turn a marble from a soda bottle until a picture comes into view. Choose your cut and save the result in your album."
+          "One marble, one cut",
+          "Your first marble holds both a fried egg and a smile. Turn it in the light until you find the angle that reveals the picture you want for your album. You only get one cut."
         ]
       ],
-      "shots": [],
-      "art": ""
+      "shots": [
+        "Qin stops at the counter after school, with jars of sweets and a toy display behind her.",
+        "A wind-up robot in its packaging sits beside the 1988 Tin Titan entry in the guide.",
+        "A cutting line crosses a blue marble on the light table, next to the angle controls.",
+        "Eight toys on two exhibition shelves, including a waving bear and a rainbow spring."
+      ],
+      "art": "Qin, a fox in a school uniform, holds a striped marble up to the light at the shop counter."
     }
   }
 }

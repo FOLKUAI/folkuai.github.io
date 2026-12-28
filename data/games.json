@@ -10,10 +10,10 @@
       "zh-CN",
       "ja"
     ],
-    "art": false,
-    "screens": 0,
-    "video": null,
-    "press": false
+    "art": true,
+    "screens": 4,
+    "video": "localized",
+    "press": true
   },
   {
     "id": "the-shop-still-open",
@@ -25,9 +25,9 @@
       "zh-TW",
       "ja"
     ],
-    "art": false,
-    "screens": 0,
-    "video": null,
-    "press": false
+    "art": true,
+    "screens": 4,
+    "video": "zh-TW",
+    "press": true
   }
 ]
