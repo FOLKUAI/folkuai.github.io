@@ -1,7 +1,5 @@
 if (document.querySelector('template#error-ja') && location.pathname !== '/404.html') {
-  let preferred
-  try { preferred = localStorage.getItem('folkuai.lang') } catch {}
-  const code = location.pathname.match(/^\/(ja|zh-tw)(?:\/|$)/)?.[1] || preferred?.toLowerCase()
+  const code = location.pathname.match(/^\/(ja|zh-tw)(?:\/|$)/)?.[1] || preferredLanguage().toLowerCase()
   const content = document.getElementById('error-' + code)
   if (content) {
     document.documentElement.lang = content.lang
@@ -26,7 +24,12 @@ toggle.addEventListener('click', () => menu(!header.classList.contains('open')))
 language.addEventListener('toggle', () => { if (language.open) menu(false) })
 for (const item of language.querySelectorAll('a[lang]')) {
   item.addEventListener('click', () => {
-    try { localStorage.setItem('folkuai.lang', item.lang) } catch {}
+    try {
+      localStorage.setItem('folkuai.lang', item.lang)
+    } catch {
+      // English shares the root URL with automatic language detection.
+      if (item.lang === 'en' && item.pathname === '/') item.search = '?lang=en'
+    }
   })
 }
 document.addEventListener('click', event => {

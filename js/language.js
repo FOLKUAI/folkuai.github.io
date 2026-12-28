@@ -1,9 +1,25 @@
-// Direct links stay in their stated language. The bare home URL honors the last choice.
 document.documentElement.classList.add('js')
-try {
-  const lang = localStorage.getItem('folkuai.lang')
-  const prefix = lang === 'zh-TW' ? '/zh-tw' : lang === 'ja' ? '/ja' : ''
-  if (prefix && location.pathname === '/') {
-    location.replace(prefix + '/' + location.search + location.hash)
+
+function preferredLanguage() {
+  try {
+    const saved = localStorage.getItem('folkuai.lang')
+    if (['en', 'zh-TW', 'ja'].includes(saved)) return saved
+  } catch { /* Browser preferences still work when storage is disabled. */ }
+
+  const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
+  for (const tag of languages) {
+    switch (tag?.toLowerCase().split('-')[0]) {
+      case 'en': return 'en'
+      case 'zh': return 'zh-TW'
+      case 'ja': return 'ja'
+    }
   }
-} catch { /* Storage can be disabled. Language links still work. */ }
+  return 'en'
+}
+
+// Only negotiate the root. A shared page always keeps its own language.
+if (location.pathname === '/' && new URLSearchParams(location.search).get('lang') !== 'en') {
+  const lang = preferredLanguage()
+  const home = lang === 'zh-TW' ? '/zh-tw/' : lang === 'ja' ? '/ja/' : ''
+  if (home) location.replace(home + location.search + location.hash)
+}
