@@ -121,6 +121,10 @@ dialog button:hover{background:#333}
 .profile p{margin-top:24px}
 .profile a,.help a{margin-top:18px}
 .lede{margin:22px 0 var(--unit);max-width:62ch}
+.devlog article{max-width:68ch;margin-block:36px}
+.devlog time{display:block;margin-bottom:12px;color:var(--text);font-size:15px}
+.devlog article p,.devlog article .inline{margin-top:20px}
+.devlog article h2 a:hover{text-decoration:underline;text-underline-offset:.15em}
 .kit,.help,.press-mail{border-top:1px solid var(--line)}
 .kit{padding:34px 0;display:grid;grid-template-columns:25% 1fr auto;gap:4%;align-items:center}
 .kit h2,.help h2{font-size:clamp(22px,1.95vw,28px)}

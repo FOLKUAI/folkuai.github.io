@@ -1,24 +1,150 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://folkuai.com/</loc></url>
-  <url><loc>https://folkuai.com/games/</loc></url>
-  <url><loc>https://folkuai.com/games/heroes-and-copper/</loc></url>
-  <url><loc>https://folkuai.com/games/the-shop-still-open/</loc></url>
-  <url><loc>https://folkuai.com/about/</loc></url>
-  <url><loc>https://folkuai.com/press/</loc></url>
-  <url><loc>https://folkuai.com/contact/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/games/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/games/heroes-and-copper/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/games/the-shop-still-open/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/about/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/press/</loc></url>
-  <url><loc>https://folkuai.com/zh-tw/contact/</loc></url>
-  <url><loc>https://folkuai.com/ja/</loc></url>
-  <url><loc>https://folkuai.com/ja/games/</loc></url>
-  <url><loc>https://folkuai.com/ja/games/heroes-and-copper/</loc></url>
-  <url><loc>https://folkuai.com/ja/games/the-shop-still-open/</loc></url>
-  <url><loc>https://folkuai.com/ja/about/</loc></url>
-  <url><loc>https://folkuai.com/ja/press/</loc></url>
-  <url><loc>https://folkuai.com/ja/contact/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://folkuai.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/games/heroes-and-copper/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/heroes-and-copper/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/games/the-shop-still-open/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/the-shop-still-open/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/about/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/press/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/press/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/press/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/press/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/games/heroes-and-copper/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/heroes-and-copper/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/games/the-shop-still-open/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/the-shop-still-open/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/about/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/press/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/press/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/press/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/press/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/zh-tw/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/games/heroes-and-copper/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/heroes-and-copper/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/heroes-and-copper/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/games/the-shop-still-open/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/games/the-shop-still-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/games/the-shop-still-open/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/about/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/press/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/press/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/press/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/press/"/>
+  </url>
+  <url>
+    <loc>https://folkuai.com/ja/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://folkuai.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://folkuai.com/zh-tw/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://folkuai.com/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://folkuai.com/contact/"/>
+  </url>
 </urlset>
