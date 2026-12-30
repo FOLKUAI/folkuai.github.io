@@ -70,6 +70,24 @@ for (const button of document.querySelectorAll('[data-copy]')) {
     }, 2600)
   })
 }
+// Keep the poster and the link usable even if scripts or third-party frames are blocked.
+for (const card of document.querySelectorAll('a[data-youtube]')) {
+  card.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return
+    const id = card.dataset.youtube
+    if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return
+    event.preventDefault()
+    const frame = document.createElement('iframe')
+    frame.className = 'player'
+    frame.title = card.getAttribute('aria-label')
+    frame.referrerPolicy = 'strict-origin-when-cross-origin'
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
+    frame.allowFullscreen = true
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'
+    card.replaceWith(frame)
+    if (event.detail === 0) frame.focus({ preventScroll: true })
+  })
+}
 const dialog = document.querySelector('dialog')
 if (dialog && dialog.showModal) {
   let index = 0, start = 0
